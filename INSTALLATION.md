@@ -5,8 +5,9 @@ no internet permission.
 
 ## From the APK
 
-1. Copy `aether-privacy-1.4.apk` to the phone (Downloads/Buddy, USB, or a GitHub Actions
-   artifact).
+1. Download `AetherPrivacy-1.4.apk` from
+   https://github.com/ethangomez115-crypto/aether-privacy/releases/tag/v1.4 (or copy
+   `aether-privacy-1.4.apk` to the phone over USB).
 2. Tap the file in **My Files > Downloads**.
 3. If Android asks, allow *Install unknown apps* for the file manager you used, then tap
    **Install** / **Update**.

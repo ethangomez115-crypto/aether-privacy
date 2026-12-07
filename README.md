@@ -75,7 +75,7 @@ aether-privacy/
 │   └── BootReceiver.java          # restore after reboot / update
 ├── res/drawable/                  # launcher + notification icons
 ├── res/values/                    # strings, theme
-├── .github/workflows/build.yml    # GitHub Actions: assembleDebug + APK artifact
+├── ci/build.yml                   # GitHub Actions recipe: assembleDebug + APK artifact
 ├── BUILD.md                       # Android Studio / Gradle / on-phone build
 ├── INSTALLATION.md                # install, first run, battery, uninstall
 ├── LICENSE                        # MIT
@@ -103,6 +103,12 @@ the Gradle files above let you open the same code in Android Studio.
    `java/`, `res/` and `androidstudio/AndroidManifest.xml`.
 
 Full details, including the Gradle CLI and GitHub Actions, are in **BUILD.md**.
+
+**Download:** the signed APK is attached to the [v1.4 release](https://github.com/ethangomez115-crypto/aether-privacy/releases/tag/v1.4).
+The GitHub CLI token used to publish this repo lacked the `workflow` scope, so the Actions
+file lives in `ci/build.yml`; copy it to `.github/workflows/build.yml` in the web editor (or
+grant that scope) to enable the CI build. The same file is already active in the local source
+archive.
 
 ## 4. Install and first run
 

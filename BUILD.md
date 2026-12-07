@@ -62,8 +62,9 @@ Version code and name come from `app.properties`.
 
 ## GitHub Actions
 
-`.github/workflows/build.yml` runs on every push to `main`/`master`, on pull requests and
-on manual dispatch:
+`ci/build.yml` (copy it to `.github/workflows/build.yml` to activate it — GitHub rejects
+workflow files pushed by an OAuth app without the `workflow` scope) runs on every push to
+`main`/`master`, on pull requests and on manual dispatch:
 
 1. Ubuntu runner, JDK 17 (Temurin), Android SDK platform 36, Gradle 8.11.1.
 2. `gradle assembleDebug`.
